@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEDIAGOD — Bigger Thinking. Bolder Impact. | Kochi Digital Marketing &amp; Creative Agency</title>
+  <meta name="description" content="MEDIAGOD is a Kochi-based digital marketing and creative agency helping businesses in Kerala, across India and around the world build brands people notice, understand and remember." />
+  <meta name="theme-color" content="#0E0E0E" />
+
+  <!-- Canonical URL (Update to your live production domain before deploying) -->
+  <link rel="canonical" href="https://mediagod.in/" />
+
+  <!-- Brand Favicon (Obsidian & MEDIAGOD Brand Blue SVG) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230E0E0E'/%3E%3Ccircle cx='20' cy='20' r='6' fill='%235183A7'/%3E%3Cpath d='M16 48V28h6l10 12 10-12h6v20h-6V37l-10 11-10-11v11h-6z' fill='%23F7F5F0'/%3E%3C/svg%3E"
+  />
+
+  <!-- Open Graph / WhatsApp / LinkedIn Preview Tags (Update absolute URLs to match your live domain) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MEDIAGOD" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://mediagod.in/" />
+  <meta property="og:title" content="MEDIAGOD — Bigger Thinking. Bolder Impact. | Kochi Digital Marketing &amp; Creative Agency" />
+  <meta property="og:description" content="MEDIAGOD is a Kochi-based digital marketing and creative agency helping businesses in Kerala, across India and around the world build brands people notice, understand and remember." />
+  <meta property="og:image" content="https://mediagod.in/assets/hero.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:image:alt" content="MEDIAGOD Kochi digital marketing and creative agency — Kerala backwaters at golden sunset" />
+
+  <!-- Twitter / X Card Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MEDIAGOD — Bigger Thinking. Bolder Impact. | Kochi Digital Marketing &amp; Creative Agency" />
+  <meta name="twitter:description" content="MEDIAGOD is a Kochi-based digital marketing and creative agency helping businesses in Kerala, across India and around the world build brands people notice, understand and remember." />
+  <meta name="twitter:image" content="https://mediagod.in/assets/hero.jpg" />
+  <meta name="twitter:image:alt" content="MEDIAGOD Kochi digital marketing and creative agency — Kerala backwaters at golden sunset" />
+
+  <!-- Google Fonts: Syne (Display), Inter (Body), Space Mono (Editorial Index Tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#F7F5F0',
+            obsidian: '#0E0E0E',
+            charcoal: '#141414',
+            lime: {
+              DEFAULT: '#5183A7',
+              hover: '#3F6D8F',
+              dark: '#162A3A',
+            },
+            hairline: 'rgba(17, 17, 17, 0.14)',
+            hairlineLight: 'rgba(255, 255, 255, 0.14)',
+          },
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['Space Mono', 'monospace'],
+          },
+          letterSpacing: {
+            tightest: '-0.04em',
+            tighter: '-0.03em',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom editorial rules & smooth micro-interactions */
+    html, body {
+      overflow-x: clip;
+    }
+
+    body {
+      background-color: #F7F5F0;
+      color: #0E0E0E;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sleek editorial fallback state when local ./assets/*.jpg files are not yet added */
+    .img-fallback::before {
+      content: attr(data-placeholder-label);
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      text-align: center;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.6);
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+
+    .img-fallback.img-fallback-light::before {
+      color: rgba(14, 14, 14, 0.6);
+      background-image:
+        linear-gradient(rgba(14, 14, 14, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(14, 14, 14, 0.05) 1px, transparent 1px);
+    }
+
+    ::selection {
+      background-color: #5183A7;
+      color: #FFFFFF;
+    }
+
+    /* Editorial reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Smooth accordion transition */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .accordion-item[data-open="true"] .accordion-content {
+      grid-template-rows: 1fr;
+    }
+
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    /* Subtle hover underline for editorial links */
+    .editorial-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .editorial-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1.5px;
+      background-color: currentColor;
+      transform: scaleX(0.35);
+      transform-origin: left center;
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .editorial-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0E0E0E;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #333;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #5183A7;
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-obsidian antialiased selection:bg-lime selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- TOP NAVIGATION BAR (STICKY)                                           -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-40 w-full bg-alabaster/90 backdrop-blur-md border-b border-hairline transition-colors duration-300">
+    <div class="max-w-[1440px] mx-auto px-5 md:px-12 h-[72px] md:h-20 flex items-center justify-between gap-3">
+      <!-- Brand Wordmark -->
+      <a href="#" class="font-display font-extrabold text-xl sm:text-2xl tracking-tightest uppercase text-[#5183A7] flex items-center gap-2 group shrink-0">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-lime border border-[#5183A7]/30 transition-transform duration-300 group-hover:scale-125"></span>
+        <span>MEDIAGOD</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 lg:gap-10 text-sm font-medium text-obsidian/80">
+        <a href="#point-of-view" class="hover:text-obsidian transition-colors py-2">Point of View</a>
+        <a href="#services" class="hover:text-obsidian transition-colors py-2">Services</a>
+        <a href="#approach" class="hover:text-obsidian transition-colors py-2">Approach</a>
+        <a href="#kochi" class="hover:text-obsidian transition-colors py-2">Kochi</a>
+        <a href="#faq" class="hover:text-obsidian transition-colors py-2">FAQ</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Menu Toggle -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <button
+          type="button"
+          data-open-modal="Full Connected System"
+          class="hidden sm:inline-flex items-center justify-center gap-2 bg-lime hover:bg-lime-hover text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 min-h-[48px] rounded-full border border-obsidian/15 shadow-sm transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
+        >
+          <span>Start a project</span>
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="md:hidden inline-flex items-center justify-center min-w-[48px] min-h-[48px] w-12 h-12 rounded-full border border-hairline bg-white text-obsidian hover:bg-lime hover:text-white transition-colors cursor-pointer"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 17h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Editorial Mobile Navigation Drawer (Outside backdrop-blur header) -->
+  <div
+    id="mobile-menu"
+    aria-hidden="true"
+    class="fixed inset-0 z-50 md:hidden bg-obsidian text-white flex flex-col justify-between px-5 pt-3 pb-8 overflow-y-auto overscroll-contain transition-all duration-300 ease-out opacity-0 -translate-y-4 pointer-events-none invisible"
+  >
+    <div>
+      <!-- Drawer Top Bar -->
+      <div class="h-16 flex items-center justify-between border-b border-hairlineLight pb-3">
+        <a href="#" class="mobile-nav-link font-display font-extrabold text-xl tracking-tightest uppercase text-[#5183A7] flex items-center gap-2">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-lime"></span>
+          <span>MEDIAGOD</span>
+        </a>
+        <button
+          id="mobile-menu-close-btn"
+          type="button"
+          aria-label="Close menu"
+          class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] w-12 h-12 rounded-full border border-hairlineLight bg-charcoal text-white hover:bg-lime hover:text-white transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Editorial Section Tag -->
+      <p class="font-mono text-[11px] uppercase tracking-widest text-lime mt-6 mb-4">
+        (NAVIGATION)
+      </p>
+
+      <!-- Mobile Links -->
+      <nav aria-label="Mobile Navigation" class="flex flex-col divide-y divide-hairlineLight border-t border-b border-hairlineLight">
+        <a href="#point-of-view" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>Point of View</span>
+          <span class="font-mono text-xs text-white/45">01</span>
+        </a>
+        <a href="#services" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>Services</span>
+          <span class="font-mono text-xs text-white/45">02</span>
+        </a>
+        <a href="#approach" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>Approach</span>
+          <span class="font-mono text-xs text-white/45">03</span>
+        </a>
+        <a href="#kochi" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>Kochi</span>
+          <span class="font-mono text-xs text-white/45">04</span>
+        </a>
+        <a href="#faq" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>FAQ</span>
+          <span class="font-mono text-xs text-white/45">05</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Drawer Bottom CTA & Metadata -->
+    <div class="pt-8 space-y-5">
+      <button
+        type="button"
+        data-open-modal="Full Connected System"
+        class="mobile-drawer-cta w-full min-h-[52px] inline-flex items-center justify-center gap-3 bg-lime hover:bg-lime-hover text-white font-semibold text-base px-6 py-3.5 rounded-full transition-colors cursor-pointer"
+      >
+        <span>Start a project</span>
+        <span aria-hidden="true">→</span>
+      </button>
+      <p class="font-mono text-[11px] uppercase tracking-widest text-white/55 text-center">
+        KOCHI · KERALA · INDIA · GLOBAL
+      </p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- SECTION 1 — HERO (01/04 OUR POINT OF VIEW)                            -->
+    <!-- ===================================================================== -->
+    <section class="relative bg-obsidian text-white border-b border-hairline overflow-hidden">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 min-h-[auto] lg:min-h-[86vh]">
+        <!-- Left Typography Column -->
+        <div class="lg:col-span-7 px-5 py-14 md:px-12 md:py-24 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-hairlineLight">
+          <div class="reveal">
+            <div class="inline-flex items-center gap-2.5 font-mono text-xs sm:text-sm uppercase tracking-widest text-lime mb-8 sm:mb-12">
+              <span class="w-2 h-2 rounded-full bg-lime"></span>
+              <span>01/04 OUR POINT OF VIEW</span>
+            </div>
+
+            <h1 class="font-display font-extrabold uppercase text-[clamp(2.15rem,9vw,3.75rem)] lg:text-[clamp(3.25rem,5.4vw,5.25rem)] leading-[0.94] tracking-tightest text-white mb-8">
+              BIGGER<br />
+              THINKING.<br />
+              <span class="text-lime">BOLDER</span><br />
+              IMPACT.
+            </h1>
+          </div>
+
+          <div class="reveal max-w-xl pt-4">
+            <p class="text-base sm:text-lg lg:text-xl text-white/80 leading-relaxed font-normal mb-9">
+              MEDIAGOD is a Kochi-based digital marketing and creative agency helping businesses in Kerala, across India and around the world build brands people notice, understand and remember.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+              <button
+                type="button"
+                data-open-modal="Full Connected System"
+                class="inline-flex items-center justify-center gap-3 bg-lime hover:bg-lime-hover text-white font-semibold text-sm sm:text-base px-6 sm:px-7 min-h-[48px] py-3.5 sm:py-4 rounded-full transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
+              >
+                <span>Start a project</span>
+                <span aria-hidden="true">→</span>
+              </button>
+
+              <a
+                href="#services"
+                class="inline-flex items-center justify-center gap-2 text-sm sm:text-base font-medium text-white hover:text-lime px-5 min-h-[48px] py-3.5 rounded-full border border-white/20 hover:border-lime/60 transition-colors"
+              >
+                <span>Explore our services</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Column: Kerala Backwaters Sunset Canoe -->
+        <div
+          data-placeholder-label="HERO PHOTO · ./assets/hero.jpg"
+          class="lg:col-span-5 relative min-h-[340px] sm:min-h-[460px] lg:min-h-full bg-charcoal overflow-hidden group"
+        >
+          <!-- IMAGE PLACEHOLDER 01: Hero Visual — Kerala backwaters at golden sunset with traditional wooden canoe (Recommended: portrait ~1200x1500px -> ./assets/hero.jpg) -->
+          <img
+            src="./assets/hero.jpg"
+            onerror="this.onerror=null;this.style.display='none';this.parentElement.style.background='#141414 radial-gradient(circle at 75% 25%, rgba(81,131,167,0.25), transparent 55%)';this.parentElement.classList.add('img-fallback');"
+            alt="Kerala backwaters at golden sunset with traditional wooden canoe"
+            class="w-full h-full object-cover object-center transition-transform duration-1000 group-hover:scale-105"
+          />
+          <!-- Warm golden-hour vignette overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-obsidian/15 to-transparent pointer-events-none"></div>
+
+          <!-- Editorial Caption Tag -->
+          <div class="absolute bottom-5 left-5 right-5 sm:bottom-8 sm:left-8 sm:right-8 flex items-center justify-between gap-4 bg-obsidian/75 backdrop-blur-md border border-white/15 rounded-2xl px-4 py-3">
+            <span class="font-mono text-[11px] sm:text-xs uppercase tracking-wider text-white/80">KOCHI · KERALA · INDIA · GLOBAL</span>
+            <span class="inline-flex items-center gap-1.5 font-mono text-[11px] text-lime">
+              <span class="w-1.5 h-1.5 rounded-full bg-lime animate-pulse"></span>
+              CONNECTED AGENCY
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2 — PHILOSOPHY ((OUR POINT OF VIEW))                          -->
+    <!-- ===================================================================== -->
+    <section id="point-of-view" class="scroll-mt-16 md:scroll-mt-20 bg-alabaster text-obsidian border-b border-hairline py-14 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-12">
+        <!-- Section Header -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 pb-10 md:pb-20 border-b border-hairline reveal">
+          <div class="lg:col-span-7">
+            <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-obsidian/65 mb-5">
+              (OUR POINT OF VIEW)
+            </p>
+            <h2 class="font-display font-extrabold uppercase text-[clamp(1.5rem,6.7vw,3.35rem)] lg:text-[clamp(2.4rem,4vw,3.85rem)] leading-[0.95] tracking-tightest">
+              FAMILIAR IS FORGETTABLE.
+            </h2>
+          </div>
+          <div class="lg:col-span-5 flex items-end">
+            <p class="text-lg sm:text-xl lg:text-2xl text-obsidian/80 leading-relaxed font-normal">
+              We bring strategy, creative thinking, production and digital distribution together so your marketing works as one connected system.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3-Column Editorial Pillar Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 border-l border-r border-b border-hairline bg-white rounded-b-3xl overflow-hidden shadow-[0_1px_2px_rgba(0,0,0,0.03)] reveal">
+          <!-- Pillar 1 -->
+          <div class="p-6 sm:p-10 lg:p-12 border-b md:border-b-0 md:border-r border-hairline flex flex-col justify-between group hover:bg-obsidian hover:text-white transition-colors duration-300">
+            <div>
+              <span class="inline-block font-mono text-xs px-2.5 py-1 rounded-md bg-alabaster text-obsidian group-hover:bg-lime group-hover:text-white mb-8 transition-colors">
+                01 / CLARITY
+              </span>
+              <h3 class="font-display font-bold text-xl md:text-lg lg:text-2xl xl:text-3xl leading-tight tracking-tight mb-4">
+                Websites that explain, engage and convert
+              </h3>
+            </div>
+            <p class="text-base text-obsidian/70 group-hover:text-white/75 leading-relaxed pt-4 border-t border-hairline group-hover:border-white/15">
+              Make the offer clear, useful and easy to act on.
+            </p>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="p-6 sm:p-10 lg:p-12 border-b md:border-b-0 md:border-r border-hairline flex flex-col justify-between group hover:bg-obsidian hover:text-white transition-colors duration-300">
+            <div>
+              <span class="inline-block font-mono text-xs px-2.5 py-1 rounded-md bg-alabaster text-obsidian group-hover:bg-lime group-hover:text-white mb-8 transition-colors">
+                02 / IDENTITY
+              </span>
+              <h3 class="font-display font-bold text-xl md:text-lg lg:text-2xl xl:text-3xl leading-tight tracking-tight mb-4">
+                Content that gives your brand a face and a voice
+              </h3>
+            </div>
+            <p class="text-base text-obsidian/70 group-hover:text-white/75 leading-relaxed pt-4 border-t border-hairline group-hover:border-white/15">
+              Build recognition through work people can see, hear and remember.
+            </p>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="p-6 sm:p-10 lg:p-12 flex flex-col justify-between group hover:bg-obsidian hover:text-white transition-colors duration-300">
+            <div>
+              <span class="inline-block font-mono text-xs px-2.5 py-1 rounded-md bg-alabaster text-obsidian group-hover:bg-lime group-hover:text-white mb-8 transition-colors">
+                03 / MOMENTUM
+              </span>
+              <h3 class="font-display font-bold text-xl md:text-lg lg:text-2xl xl:text-3xl leading-tight tracking-tight mb-4">
+                Marketing that turns attention into action
+              </h3>
+            </div>
+            <p class="text-base text-obsidian/70 group-hover:text-white/75 leading-relaxed pt-4 border-t border-hairline group-hover:border-white/15">
+              Connect the message, the audience and the next step.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3 — SERVICES OVERVIEW (02/04 WHAT WE DO)                      -->
+    <!-- ===================================================================== -->
+    <section id="services" class="scroll-mt-16 md:scroll-mt-20 bg-alabaster text-obsidian border-b border-hairline py-14 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-12">
+        <!-- Header -->
+        <div class="max-w-4xl mb-10 md:mb-20 reveal">
+          <div class="inline-flex items-center gap-2.5 font-mono text-xs sm:text-sm uppercase tracking-widest text-obsidian/70 mb-5">
+            <span class="w-2 h-2 rounded-full bg-obsidian"></span>
+            <span>02/04 WHAT WE DO</span>
+          </div>
+          <h2 class="font-display font-extrabold uppercase text-[clamp(1.55rem,6.9vw,3.5rem)] lg:text-7xl leading-[0.95] tracking-tightest mb-6">
+            STRATEGY. CREATIVE. PRODUCTION. GROWTH.
+          </h2>
+          <p class="text-lg sm:text-xl lg:text-2xl text-obsidian/75 leading-relaxed">
+            One connected partner for the work that moves a brand forward.
+          </p>
+        </div>
+
+        <!-- 4-Card Interactive Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 reveal">
+          <!-- Card 01: WEB & EXPERIENCE -->
+          <a
+            href="#web-experience"
+            class="group bg-white rounded-3xl border border-hairline p-6 sm:p-8 md:p-10 flex flex-col justify-between transition-all duration-300 hover:border-obsidian hover:shadow-xl hover:-translate-y-1"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-8">
+                <span class="font-mono text-xs uppercase tracking-widest px-3 py-1.5 rounded-full bg-alabaster group-hover:bg-lime text-obsidian group-hover:text-white font-bold transition-colors">
+                  WEB &amp; EXPERIENCE
+                </span>
+                <span class="w-10 h-10 rounded-full border border-hairline flex items-center justify-center text-obsidian group-hover:bg-obsidian group-hover:text-lime transition-colors">
+                  ↘
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl leading-snug mb-6">
+                Digital experiences built to move people forward.
+              </h3>
+            </div>
+            <ul class="space-y-3 pt-6 border-t border-hairline text-sm sm:text-base text-obsidian/80">
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Website development</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>E-commerce websites</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Landing pages and digital experiences</span>
+              </li>
+            </ul>
+          </a>
+
+          <!-- Card 02: BRAND BUILDING -->
+          <a
+            href="#brand-building"
+            class="group bg-white rounded-3xl border border-hairline p-6 sm:p-8 md:p-10 flex flex-col justify-between transition-all duration-300 hover:border-obsidian hover:shadow-xl hover:-translate-y-1"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-8">
+                <span class="font-mono text-xs uppercase tracking-widest px-3 py-1.5 rounded-full bg-alabaster group-hover:bg-lime text-obsidian group-hover:text-white font-bold transition-colors">
+                  BRAND BUILDING
+                </span>
+                <span class="w-10 h-10 rounded-full border border-hairline flex items-center justify-center text-obsidian group-hover:bg-obsidian group-hover:text-lime transition-colors">
+                  ↘
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl leading-snug mb-6">
+                Brands with a clear reason to be remembered.
+              </h3>
+            </div>
+            <ul class="space-y-3 pt-6 border-t border-hairline text-sm sm:text-base text-obsidian/80">
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Branding and brand strategy</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Brand building</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Offline branding</span>
+              </li>
+            </ul>
+          </a>
+
+          <!-- Card 03: GROWTH & MEDIA -->
+          <a
+            href="#growth-media"
+            class="group bg-white rounded-3xl border border-hairline p-6 sm:p-8 md:p-10 flex flex-col justify-between transition-all duration-300 hover:border-obsidian hover:shadow-xl hover:-translate-y-1"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-8">
+                <span class="font-mono text-xs uppercase tracking-widest px-3 py-1.5 rounded-full bg-alabaster group-hover:bg-lime text-obsidian group-hover:text-white font-bold transition-colors">
+                  GROWTH &amp; MEDIA
+                </span>
+                <span class="w-10 h-10 rounded-full border border-hairline flex items-center justify-center text-obsidian group-hover:bg-obsidian group-hover:text-lime transition-colors">
+                  ↘
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl leading-snug mb-6">
+                Distribution that turns reach into response.
+              </h3>
+            </div>
+            <ul class="space-y-3 pt-6 border-t border-hairline text-sm sm:text-base text-obsidian/80">
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Performance marketing</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Online media promotions</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Influencer marketing</span>
+              </li>
+            </ul>
+          </a>
+
+          <!-- Card 04: CONTENT & PRODUCTION -->
+          <a
+            href="#content-production"
+            class="group bg-white rounded-3xl border border-hairline p-6 sm:p-8 md:p-10 flex flex-col justify-between transition-all duration-300 hover:border-obsidian hover:shadow-xl hover:-translate-y-1"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-8">
+                <span class="font-mono text-xs uppercase tracking-widest px-3 py-1.5 rounded-full bg-alabaster group-hover:bg-lime text-obsidian group-hover:text-white font-bold transition-colors">
+                  CONTENT &amp; PRODUCTION
+                </span>
+                <span class="w-10 h-10 rounded-full border border-hairline flex items-center justify-center text-obsidian group-hover:bg-obsidian group-hover:text-lime transition-colors">
+                  ↘
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl leading-snug mb-6">
+                Content made for the way people pay attention.
+              </h3>
+            </div>
+            <ul class="space-y-3 pt-6 border-t border-hairline text-sm sm:text-base text-obsidian/80">
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Video production and video commercials</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>Product photography and photoshoots</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-obsidian group-hover:bg-lime-dark"></span>
+                <span>3D walkthrough video production for real estate</span>
+              </li>
+            </ul>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4 — DEEP DIVE: (WEB & EXPERIENCE)                             -->
+    <!-- ===================================================================== -->
+    <section id="web-experience" class="scroll-mt-16 md:scroll-mt-20 bg-white text-obsidian border-b border-hairline py-14 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+          <!-- Left Image Showcase -->
+          <div class="lg:col-span-5 reveal">
+            <div
+              data-placeholder-label="WEB MOCKUP · ./assets/web-mockup.jpg"
+              class="relative rounded-3xl overflow-hidden border border-hairline bg-alabaster aspect-[4/5] shadow-md group"
+            >
+              <!-- IMAGE PLACEHOLDER 02: Web & Experience — Mobile web interface mockup in sunlit studio (Recommended: 4:5 portrait ~1000x1250px -> ./assets/web-mockup.jpg) -->
+              <img
+                src="./assets/web-mockup.jpg"
+                onerror="this.onerror=null;this.style.display='none';this.parentElement.style.background='#EAE6DC radial-gradient(circle at 80% 20%, rgba(81,131,167,0.38), transparent 55%)';this.parentElement.classList.add('img-fallback','img-fallback-light');"
+                alt="Mobile web interface mockup in sunlit studio"
+                class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+              />
+              <!-- Floating Brand Accent Pill inspired by PDF Page 4 -->
+              <div class="absolute top-5 left-5 bg-lime text-white font-display font-extrabold text-xs tracking-tight uppercase px-3.5 py-1.5 rounded-full border border-obsidian/15 shadow-sm">
+                MEDIAGOD
+              </div>
+              <div class="absolute bottom-5 left-5 right-5 bg-white/90 backdrop-blur-md border border-hairline rounded-2xl p-4 flex items-center justify-between">
+                <div>
+                  <p class="font-mono text-[11px] uppercase text-obsidian/60">CONVERSION ARCHITECTURE</p>
+                  <p class="font-display font-bold text-sm text-obsidian">Fast · Responsive · SEO-Ready</p>
+                </div>
+                <span class="w-8 h-8 rounded-full bg-lime text-white flex items-center justify-center font-bold text-xs">↗</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content Column -->
+          <div class="lg:col-span-7 reveal">
+            <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-obsidian/65 mb-5">
+              (WEB &amp; EXPERIENCE)
+            </p>
+            <h2 class="font-display font-extrabold uppercase text-[clamp(1.75rem,7.2vw,3rem)] lg:text-[clamp(2.5rem,4.4vw,3.75rem)] leading-[0.96] tracking-tightest mb-6">
+              MAKE YOUR FIRST IMPRESSION WORK HARDER.
+            </h2>
+            <p class="text-lg sm:text-xl text-obsidian/75 leading-relaxed mb-10 max-w-2xl">
+              We create fast, responsive and conversion-focused websites that make your offer clear and your next step easy.
+            </p>
+
+            <!-- 3 Capability Blocks -->
+            <div class="divide-y divide-hairline border-t border-b border-hairline mb-10">
+              <div class="py-6 sm:py-7 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6">
+                <h3 class="sm:col-span-5 font-mono font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">
+                  WEBSITE DEVELOPMENT
+                </h3>
+                <p class="sm:col-span-7 text-base text-obsidian/75 leading-relaxed">
+                  Websites for credibility, discovery and growth.
+                </p>
+              </div>
+
+              <div class="py-6 sm:py-7 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6">
+                <h3 class="sm:col-span-5 font-mono font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">
+                  E-COMMERCE WEBSITES
+                </h3>
+                <p class="sm:col-span-7 text-base text-obsidian/75 leading-relaxed">
+                  Digital storefronts designed around browsing, buying and repeat action.
+                </p>
+              </div>
+
+              <div class="py-6 sm:py-7 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6">
+                <h3 class="sm:col-span-5 font-mono font-bold text-xs sm:text-sm uppercase tracking-wider text-obsidian">
+                  SEO-READY STRUCTURE
+                </h3>
+                <p class="sm:col-span-7 text-base text-obsidian/75 leading-relaxed">
+                  Clear page hierarchy, useful content, strong calls to action and foundations built for search visibility.
+                </p>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              data-open-modal="Web & Experience"
+              class="inline-flex items-center justify-center gap-3 bg-obsidian hover:bg-lime text-white font-semibold text-sm sm:text-base px-7 min-h-[48px] py-4 rounded-full transition-colors duration-200 cursor-pointer"
+            >
+              <span>Talk about your website</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 5 — DEEP DIVE: (CONTENT & PRODUCTION) [DARK OBSIDIAN]         -->
+    <!-- ===================================================================== -->
+    <section id="content-production" class="scroll-mt-16 md:scroll-mt-20 bg-obsidian text-white border-b border-hairline py-14 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+          <!-- Left Content Column -->
+          <div class="lg:col-span-7 order-2 lg:order-1 reveal">
+            <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-lime mb-5">
+              (CONTENT &amp; PRODUCTION)
+            </p>
+            <h2 class="font-display font-extrabold uppercase text-[clamp(1.55rem,7vw,3rem)] lg:text-[clamp(2.4rem,4.1vw,3.75rem)] leading-[0.96] tracking-tightest mb-6">
+              GOOD IDEAS DESERVE GOOD PRODUCTION.
+            </h2>
+            <p class="text-lg sm:text-xl text-white/75 leading-relaxed mb-10 max-w-2xl">
+              From the first concept to the final cut, we produce content that helps people understand your product, remember your brand and take action.
+            </p>
+
+            <!-- 3 Capability Blocks -->
+            <div class="divide-y divide-hairlineLight border-t border-b border-hairlineLight mb-10">
+              <div class="py-6 sm:py-7 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6">
+                <h3 class="sm:col-span-5 font-mono font-bold text-xs sm:text-sm uppercase tracking-wider text-lime">
+                  VIDEO PRODUCTION
+                </h3>
+                <p class="sm:col-span-7 text-base text-white/80 leading-relaxed">
+                  Brand films, social-first videos, edits and video commercials.
+                </p>
+              </div>
+
+              <div class="py-6 sm:py-7 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6">
+                <h3 class="sm:col-span-5 font-mono font-bold text-xs sm:text-sm uppercase tracking-wider text-lime">
+                  PRODUCT PHOTOGRAPHY
+                </h3>
+                <p class="sm:col-span-7 text-base text-white/80 leading-relaxed">
+                  Campaign-ready product photography and photoshoots built around how your audience sees value.
+                </p>
+              </div>
+
+              <div class="py-6 sm:py-7 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6">
+                <h3 class="sm:col-span-5 font-mono font-bold text-xs sm:text-sm uppercase tracking-wider text-lime">
+                  REAL ESTATE WALKTHROUGHS
+                </h3>
+                <p class="sm:col-span-7 text-base text-white/80 leading-relaxed">
+                  3D walkthrough video production that helps potential buyers experience a property before they visit.
+                </p>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              data-open-modal="Content & Production"
+              class="inline-flex items-center justify-center gap-3 bg-lime hover:bg-lime-hover text-white font-semibold text-sm sm:text-base px-7 min-h-[48px] py-4 rounded-full transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
+            >
+              <span>Plan your next production</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <!-- Right Studio Photography Visual -->
+          <div class="lg:col-span-5 order-1 lg:order-2 reveal">
+            <div
+              data-placeholder-label="PRODUCTION · ./assets/production.jpg"
+              class="relative rounded-3xl overflow-hidden border border-hairlineLight bg-charcoal aspect-[4/5] group"
+            >
+              <!-- IMAGE PLACEHOLDER 03: Content & Production — Studio product photography shoot with softbox lighting and camera (Recommended: 4:5 portrait ~1000x1250px -> ./assets/production.jpg) -->
+              <img
+                src="./assets/production.jpg"
+                onerror="this.onerror=null;this.style.display='none';this.parentElement.style.background='#141414 radial-gradient(circle at 25% 25%, rgba(81,131,167,0.24), transparent 55%)';this.parentElement.classList.add('img-fallback');"
+                alt="Studio product photography shoot with softbox lighting and camera"
+                class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-transparent pointer-events-none"></div>
+              <div class="absolute bottom-5 left-5 right-5 flex items-center justify-between bg-obsidian/80 backdrop-blur-md border border-white/15 rounded-2xl px-4 py-3">
+                <span class="font-mono text-[11px] uppercase tracking-wider text-white/80">FILM · STILLS · 3D ARCHITECTURAL</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-lime"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 6 — DEEP DIVE: (BRAND BUILDING)                               -->
+    <!-- ===================================================================== -->
+    <section id="brand-building" class="scroll-mt-16 md:scroll-mt-20 bg-alabaster text-obsidian border-b border-hairline py-14 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-12">
+        <!-- Top Editorial Header -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 mb-10 md:mb-20 reveal">
+          <div class="lg:col-span-7">
+            <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-obsidian/65 mb-5">
+              (BRAND BUILDING)
+            </p>
+            <h2 class="font-display font-extrabold uppercase text-[clamp(1.85rem,8.4vw,3.75rem)] sm:text-6xl lg:text-7xl leading-[0.95] tracking-tightest">
+              A LOGO IS A START. A BRAND IS THE SYSTEM.
+            </h2>
+          </div>
+          <div class="lg:col-span-5 flex flex-col justify-between gap-6">
+            <p class="text-lg sm:text-xl text-obsidian/75 leading-relaxed">
+              We shape the ideas, identity and everyday touchpoints that make your business recognisable across digital and physical spaces.
+            </p>
+            <div>
+              <button
+                type="button"
+                data-open-modal="Brand Building"
+                class="inline-flex items-center justify-center gap-3 bg-obsidian hover:bg-lime text-white font-semibold text-sm sm:text-base px-7 min-h-[48px] py-4 rounded-full transition-colors duration-200 cursor-pointer"
+              >
+                <span>Build the brand system</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Numbered Pillars (01, 02, 03) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-8 reveal">
+          <!-- 01 -->
+          <div class="bg-white rounded-3xl border border-hairline p-6 sm:p-8 md:p-10 flex flex-col justify-between min-h-[240px] md:min-h-[290px] hover:border-obsidian transition-colors">
+            <div class="flex items-center justify-between mb-10">
+              <span class="font-display font-extrabold text-4xl sm:text-5xl text-obsidian">01</span>
+              <span class="w-3 h-3 rounded-full bg-lime border border-obsidian"></span>
+            </div>
+            <div>
+              <h3 class="font-mono font-bold text-xs sm:text-sm uppercase tracking-widest text-obsidian mb-3">
+                BRAND STRATEGY
+              </h3>
+              <p class="text-base sm:text-lg text-obsidian/75 leading-relaxed">
+                Positioning, audience understanding and a sharper reason to choose you.
+              </p>
+            </div>
+          </div>
+
+          <!-- 02 -->
+          <div class="bg-white rounded-3xl border border-hairline p-6 sm:p-8 md:p-10 flex flex-col justify-between min-h-[240px] md:min-h-[290px] hover:border-obsidian transition-colors">
+            <div class="flex items-center justify-between mb-10">
+              <span class="font-display font-extrabold text-4xl sm:text-5xl text-obsidian">02</span>
+              <span class="w-3 h-3 rounded-full bg-lime border border-obsidian"></span>
+            </div>
+            <div>
+              <h3 class="font-mono font-bold text-xs sm:text-sm uppercase tracking-widest text-obsidian mb-3">
+                VISUAL IDENTITY
+              </h3>
+              <p class="text-base sm:text-lg text-obsidian/75 leading-relaxed">
+                Brand identities and systems that stay consistent as you grow.
+              </p>
+            </div>
+          </div>
+
+          <!-- 03 -->
+          <div class="bg-white rounded-3xl border border-hairline p-6 sm:p-8 md:p-10 flex flex-col justify-between min-h-[240px] md:min-h-[290px] hover:border-obsidian transition-colors">
+            <div class="flex items-center justify-between mb-10">
+              <span class="font-display font-extrabold text-4xl sm:text-5xl text-obsidian">03</span>
+              <span class="w-3 h-3 rounded-full bg-lime border border-obsidian"></span>
+            </div>
+            <div>
+              <h3 class="font-mono font-bold text-xs sm:text-sm uppercase tracking-widest text-obsidian mb-3">
+                OFFLINE BRANDING
+              </h3>
+              <p class="text-base sm:text-lg text-obsidian/75 leading-relaxed">
+                Print, spaces, signage and real-world touchpoints that carry the brand beyond the screen.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 7 — DEEP DIVE: (GROWTH & MEDIA)                               -->
+    <!-- ===================================================================== -->
+    <section id="growth-media" class="scroll-mt-16 md:scroll-mt-20 bg-white text-obsidian border-b border-hairline py-14 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-12">
+        <!-- Header Row -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 pb-10 md:pb-16 border-b border-hairline reveal">
+          <div class="lg:col-span-7">
+            <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-obsidian/65 mb-5">
+              (GROWTH &amp; MEDIA)
+            </p>
+            <h2 class="font-display font-extrabold uppercase text-[clamp(1.75rem,7.2vw,3.5rem)] lg:text-[clamp(2.75rem,4.8vw,4.5rem)] leading-[0.95] tracking-tightest">
+              ATTENTION IS ONLY THE BEGINNING.
+            </h2>
+          </div>
+          <div class="lg:col-span-5 flex flex-col justify-between gap-6">
+            <p class="text-lg sm:text-xl text-obsidian/75 leading-relaxed">
+              We connect the right message to the right audience and optimise the journey from attention to enquiry, purchase or repeat action.
+            </p>
+            <div>
+              <button
+                type="button"
+                data-open-modal="Growth & Media"
+                class="inline-flex items-center justify-center gap-3 bg-lime hover:bg-lime-hover text-white font-semibold text-sm sm:text-base px-7 min-h-[48px] py-4 rounded-full border border-obsidian/15 transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
+              >
+                <span>Turn attention into action</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Capability Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 border-l border-r border-b border-hairline rounded-b-3xl overflow-hidden bg-alabaster reveal">
+          <!-- Card 1 -->
+          <div class="p-6 sm:p-10 lg:p-12 border-b md:border-b-0 md:border-r border-hairline flex flex-col justify-between">
+            <span class="font-mono text-xs uppercase tracking-widest text-obsidian/50 mb-8">01 / PAID &amp; FUNNEL</span>
+            <div>
+              <h3 class="font-display font-bold uppercase text-lg md:text-[15px] lg:text-lg xl:text-2xl tracking-tight mb-4">
+                PERFORMANCE MARKETING
+              </h3>
+              <p class="text-base text-obsidian/75 leading-relaxed">
+                Campaign strategy, paid media, audience planning and optimisation.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="p-6 sm:p-10 lg:p-12 border-b md:border-b-0 md:border-r border-hairline flex flex-col justify-between">
+            <span class="font-mono text-xs uppercase tracking-widest text-obsidian/50 mb-8">02 / REACH &amp; LAUNCH</span>
+            <div>
+              <h3 class="font-display font-bold uppercase text-lg md:text-[15px] lg:text-lg xl:text-2xl tracking-tight mb-4">
+                ONLINE MEDIA PROMOTIONS
+              </h3>
+              <p class="text-base text-obsidian/75 leading-relaxed">
+                Digital distribution that puts your brand, launch or offer in front of the right people.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="p-6 sm:p-10 lg:p-12 flex flex-col justify-between">
+            <span class="font-mono text-xs uppercase tracking-widest text-obsidian/50 mb-8">03 / CREATOR TRUST</span>
+            <div>
+              <h3 class="font-display font-bold uppercase text-lg md:text-[15px] lg:text-lg xl:text-2xl tracking-tight mb-4">
+                INFLUENCER MARKETING
+              </h3>
+              <p class="text-base text-obsidian/75 leading-relaxed">
+                Creator-led campaigns designed for relevance, trust and action.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 8 — OUR APPROACH (03/04 OUR APPROACH)                         -->
+    <!-- ===================================================================== -->
+    <section id="approach" class="scroll-mt-16 md:scroll-mt-20 bg-alabaster text-obsidian border-b border-hairline py-14 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-12">
+        <!-- Wide Editorial Visual Banner -->
+        <div
+          data-placeholder-label="APPROACH BANNER · ./assets/approach.jpg"
+          class="relative rounded-3xl overflow-hidden border border-hairline mb-10 md:mb-20 aspect-[16/9] sm:aspect-[21/9] bg-charcoal reveal group"
+        >
+          <!-- IMAGE PLACEHOLDER 04: Our Approach — Creative directors reviewing printed brand collateral in natural studio light (Recommended: wide 21:9 landscape ~1600x700px -> ./assets/approach.jpg) -->
+          <img
+            src="./assets/approach.jpg"
+            onerror="this.onerror=null;this.style.display='none';this.parentElement.style.background='#141414 radial-gradient(circle at 80% 50%, rgba(81,131,167,0.24), transparent 55%)';this.parentElement.classList.add('img-fallback');"
+            alt="Creative directors reviewing printed brand collateral in natural studio light"
+            class="w-full h-full object-cover object-center transition-transform duration-1000 group-hover:scale-105"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/65 via-transparent to-transparent pointer-events-none"></div>
+          <div class="absolute bottom-5 left-5 sm:bottom-8 sm:left-8 inline-flex items-center gap-2.5 bg-lime text-white font-mono text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">
+            <span>03/04 OUR APPROACH</span>
+          </div>
+        </div>
+
+        <!-- Headline & Lead -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 mb-10 md:mb-16 reveal">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2.5 font-mono text-xs sm:text-sm uppercase tracking-widest text-obsidian/70 mb-4">
+              <span class="w-2 h-2 rounded-full bg-obsidian"></span>
+              <span>03/04 OUR APPROACH</span>
+            </div>
+            <h2 class="font-display font-extrabold uppercase text-[clamp(1.85rem,7.8vw,3.75rem)] lg:text-[clamp(3rem,5vw,4.5rem)] leading-[0.95] tracking-tightest">
+              SMALL WHERE IT MATTERS. BIG WHERE IT COUNTS.
+            </h2>
+          </div>
+          <div class="lg:col-span-5 flex items-end">
+            <p class="text-lg sm:text-xl text-obsidian/75 leading-relaxed">
+              We keep the process focused, flexible and close to the work, with the capability to take an idea from first conversation to final outcome.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4-Step Process Grid (01 to 04) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-hairline rounded-3xl overflow-hidden bg-white reveal">
+          <!-- Step 01 -->
+          <div class="p-6 lg:p-6 xl:p-8 border-b sm:border-r border-hairline flex flex-col justify-between min-h-[200px] sm:min-h-[250px] group hover:bg-obsidian hover:text-white transition-colors duration-300">
+            <span class="font-mono text-sm font-bold px-3 py-1 rounded-full bg-alabaster text-obsidian group-hover:bg-lime group-hover:text-white w-fit">
+              01
+            </span>
+            <div class="pt-8 sm:pt-10">
+              <h3 class="font-display font-extrabold uppercase text-lg lg:text-[clamp(0.925rem,1.4vw,1.35rem)] tracking-tight mb-3">
+                UNDERSTAND
+              </h3>
+              <p class="text-sm sm:text-base text-obsidian/75 group-hover:text-white/75 leading-relaxed">
+                Learn your business, audience, market and goal.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="p-6 lg:p-6 xl:p-8 border-b lg:border-r border-hairline flex flex-col justify-between min-h-[200px] sm:min-h-[250px] group hover:bg-obsidian hover:text-white transition-colors duration-300">
+            <span class="font-mono text-sm font-bold px-3 py-1 rounded-full bg-alabaster text-obsidian group-hover:bg-lime group-hover:text-white w-fit">
+              02
+            </span>
+            <div class="pt-8 sm:pt-10">
+              <h3 class="font-display font-extrabold uppercase text-lg lg:text-[clamp(0.925rem,1.4vw,1.35rem)] tracking-tight mb-3">
+                SHAPE
+              </h3>
+              <p class="text-sm sm:text-base text-obsidian/75 group-hover:text-white/75 leading-relaxed">
+                Turn the brief into a clear strategic and creative direction.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="p-6 lg:p-6 xl:p-8 border-b sm:border-b-0 sm:border-r border-hairline flex flex-col justify-between min-h-[200px] sm:min-h-[250px] group hover:bg-obsidian hover:text-white transition-colors duration-300">
+            <span class="font-mono text-sm font-bold px-3 py-1 rounded-full bg-alabaster text-obsidian group-hover:bg-lime group-hover:text-white w-fit">
+              03
+            </span>
+            <div class="pt-8 sm:pt-10">
+              <h3 class="font-display font-extrabold uppercase text-lg lg:text-[clamp(0.925rem,1.4vw,1.35rem)] tracking-tight mb-3">
+                MAKE
+              </h3>
+              <p class="text-sm sm:text-base text-obsidian/75 group-hover:text-white/75 leading-relaxed">
+                Build the website, brand assets, content and campaigns.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 04 -->
+          <div class="p-6 lg:p-6 xl:p-8 flex flex-col justify-between min-h-[200px] sm:min-h-[250px] group hover:bg-obsidian hover:text-white transition-colors duration-300">
+            <span class="font-mono text-sm font-bold px-3 py-1 rounded-full bg-alabaster text-obsidian group-hover:bg-lime group-hover:text-white w-fit">
+              04
+            </span>
+            <div class="pt-8 sm:pt-10">
+              <h3 class="font-display font-extrabold uppercase text-lg lg:text-[clamp(0.925rem,1.4vw,1.35rem)] tracking-tight mb-3">
+                MOVE
+              </h3>
+              <p class="text-sm sm:text-base text-obsidian/75 group-hover:text-white/75 leading-relaxed">
+                Launch, promote, measure and improve what matters.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 9 — LOCATION & GLOBAL REACH ((KOCHI / KERALA / INDIA / WORLD))-->
+    <!-- ===================================================================== -->
+    <section id="kochi" class="scroll-mt-16 md:scroll-mt-20 bg-obsidian text-white border-b border-hairline py-14 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+          <!-- Left Visual: Twilight Kochi Backwaters / Chinese Fishing Nets -->
+          <div class="lg:col-span-6 reveal">
+            <div
+              data-placeholder-label="KOCHI LOCATION · ./assets/kochi.jpg"
+              class="relative rounded-3xl overflow-hidden border border-hairlineLight bg-charcoal aspect-[4/4] sm:aspect-[5/4] group"
+            >
+              <!-- IMAGE PLACEHOLDER 05: Kochi Location — Twilight Kochi backwaters and Chinese fishing nets with glowing water reflections (Recommended: 5:4 landscape ~1400x1120px -> ./assets/kochi.jpg) -->
+              <img
+                src="./assets/kochi.jpg"
+                onerror="this.onerror=null;this.style.display='none';this.parentElement.style.background='#141414 radial-gradient(circle at 30% 70%, rgba(81,131,167,0.25), transparent 55%)';this.parentElement.classList.add('img-fallback');"
+                alt="Twilight Kochi backwaters and Chinese fishing nets with glowing water reflections"
+                class="w-full h-full object-cover object-center transition-transform duration-1000 group-hover:scale-105"
+              />
+              <div class="absolute inset-0 bg-gradient-to-tr from-obsidian/80 via-obsidian/20 to-transparent pointer-events-none"></div>
+
+              <!-- Signature Electric Lime Architectural Accent Line inspired by PDF Page 9 -->
+              <div class="absolute bottom-0 left-0 right-0 h-1.5 bg-lime"></div>
+
+              <div class="absolute top-5 left-5 bg-obsidian/80 backdrop-blur-md border border-white/15 rounded-full px-4 py-1.5 font-mono text-xs text-lime">
+                9.9312° N, 76.2673° E — KOCHI
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Editorial Content -->
+          <div class="lg:col-span-6 reveal">
+            <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-lime mb-5">
+              (KOCHI / KERALA / INDIA / THE WORLD)
+            </p>
+            <h2 class="font-display font-extrabold uppercase text-[clamp(1.8rem,7.8vw,3rem)] lg:text-[clamp(2.35rem,3.9vw,3.75rem)] leading-[0.96] tracking-tightest mb-6">
+              BUILT IN KOCHI. READY FOR ANYWHERE.
+            </h2>
+            <p class="text-lg sm:text-xl text-white/80 leading-relaxed mb-8">
+              MEDIAGOD is based in Kochi, Kerala, with the capability to work with ambitious businesses across India and international markets.
+            </p>
+
+            <!-- 3 Bullet Points with Lime Markers -->
+            <ul class="space-y-4 border-t border-b border-hairlineLight py-8 mb-10 text-base sm:text-lg text-white/90">
+              <li class="flex items-start gap-4">
+                <span class="mt-2 w-2.5 h-2.5 rounded-full bg-lime shrink-0"></span>
+                <span>Local understanding with a wider point of view</span>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="mt-2 w-2.5 h-2.5 rounded-full bg-lime shrink-0"></span>
+                <span>Flexible support for launches, campaigns and ongoing growth</span>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="mt-2 w-2.5 h-2.5 rounded-full bg-lime shrink-0"></span>
+                <span>One connected partner instead of disconnected vendors</span>
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              data-open-modal="Full Connected System"
+              class="inline-flex items-center justify-center gap-3 bg-lime hover:bg-lime-hover text-white font-semibold text-sm sm:text-base px-7 min-h-[48px] py-4 rounded-full transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
+            >
+              <span>Start a conversation</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 10 — FAQ (04/04 FAQ)                                          -->
+    <!-- ===================================================================== -->
+    <section id="faq" class="scroll-mt-16 md:scroll-mt-20 bg-alabaster text-obsidian py-14 md:py-24">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16">
+          <!-- Left Sticky Heading -->
+          <div class="lg:col-span-5 reveal">
+            <div class="lg:sticky lg:top-28">
+              <div class="inline-flex items-center gap-2.5 font-mono text-xs sm:text-sm uppercase tracking-widest text-obsidian/70 mb-5">
+                <span class="w-2 h-2 rounded-full bg-obsidian"></span>
+                <span>04/04 FAQ</span>
+              </div>
+              <h2 class="font-display font-extrabold uppercase text-[clamp(1.8rem,7.8vw,3rem)] lg:text-[clamp(2rem,3.35vw,3.25rem)] leading-[0.96] tracking-tightest mb-6">
+                QUESTIONS BEFORE WE START?
+              </h2>
+              <p class="text-lg text-obsidian/75 leading-relaxed">
+                A clear first conversation is usually the fastest way to find the right next step.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Interactive Accordion -->
+          <div class="lg:col-span-7 reveal">
+            <div id="faq-accordion" class="divide-y divide-hairline border-t border-b border-hairline bg-white rounded-3xl px-5 sm:px-10 shadow-sm">
+              <!-- Q1 (Open by default) -->
+              <div class="accordion-item py-4 sm:py-7" data-open="true">
+                <button
+                  type="button"
+                  class="accordion-trigger w-full min-h-[48px] py-2 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+                  aria-expanded="true"
+                >
+                  <span class="font-display font-bold text-lg sm:text-2xl text-obsidian group-hover:text-obsidian/80 transition-colors">
+                    Do you work with businesses outside Kerala?
+                  </span>
+                  <span class="accordion-icon w-10 h-10 rounded-full border border-hairline flex items-center justify-center shrink-0 bg-lime text-white font-mono text-lg transition-transform duration-300">
+                    −
+                  </span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner">
+                    <p class="pt-3 sm:pt-4 pr-2 sm:pr-10 text-base sm:text-lg text-obsidian/75 leading-relaxed">
+                      Yes. We are based in Kochi and work with clients across India and abroad.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Q2 -->
+              <div class="accordion-item py-4 sm:py-7" data-open="false">
+                <button
+                  type="button"
+                  class="accordion-trigger w-full min-h-[48px] py-2 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+                  aria-expanded="false"
+                >
+                  <span class="font-display font-bold text-lg sm:text-2xl text-obsidian group-hover:text-obsidian/80 transition-colors">
+                    Can you handle both branding and marketing?
+                  </span>
+                  <span class="accordion-icon w-10 h-10 rounded-full border border-hairline flex items-center justify-center shrink-0 bg-alabaster text-obsidian font-mono text-lg transition-transform duration-300">
+                    +
+                  </span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner">
+                    <p class="pt-3 sm:pt-4 pr-2 sm:pr-10 text-base sm:text-lg text-obsidian/75 leading-relaxed">
+                      Yes. We can support the brand foundation, creative production, website, media promotion and performance marketing together.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Q3 -->
+              <div class="accordion-item py-4 sm:py-7" data-open="false">
+                <button
+                  type="button"
+                  class="accordion-trigger w-full min-h-[48px] py-2 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+                  aria-expanded="false"
+                >
+                  <span class="font-display font-bold text-lg sm:text-2xl text-obsidian group-hover:text-obsidian/80 transition-colors">
+                    Do you create real estate marketing videos?
+                  </span>
+                  <span class="accordion-icon w-10 h-10 rounded-full border border-hairline flex items-center justify-center shrink-0 bg-alabaster text-obsidian font-mono text-lg transition-transform duration-300">
+                    +
+                  </span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner">
+                    <p class="pt-3 sm:pt-4 pr-2 sm:pr-10 text-base sm:text-lg text-obsidian/75 leading-relaxed">
+                      Yes. Our services include 3D walkthrough video production for real estate projects, along with video commercials, photography and digital promotion.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Q4 -->
+              <div class="accordion-item py-4 sm:py-7" data-open="false">
+                <button
+                  type="button"
+                  class="accordion-trigger w-full min-h-[48px] py-2 flex items-center justify-between gap-4 sm:gap-6 text-left cursor-pointer group"
+                  aria-expanded="false"
+                >
+                  <span class="font-display font-bold text-lg sm:text-2xl text-obsidian group-hover:text-obsidian/80 transition-colors">
+                    How do we start?
+                  </span>
+                  <span class="accordion-icon w-10 h-10 rounded-full border border-hairline flex items-center justify-center shrink-0 bg-alabaster text-obsidian font-mono text-lg transition-transform duration-300">
+                    +
+                  </span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner">
+                    <p class="pt-3 sm:pt-4 pr-2 sm:pr-10 text-base sm:text-lg text-obsidian/75 leading-relaxed">
+                      Tell us what you are building, launching or trying to improve. We will come back with the right next step.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- CLOSING HIGH-IMPACT CTA & FOOTER BLOCK (PAGE 10 SIGNATURE LIME BLOCK) -->
+  <!-- ===================================================================== -->
+  <footer class="bg-alabaster px-5 md:px-12 pb-10">
+    <!-- Brand Blue Signature Poster Block (Inspired directly by PDF Page 10) -->
+    <div class="max-w-[1440px] mx-auto bg-lime text-white rounded-[2rem] sm:rounded-[2.5rem] border border-obsidian/15 p-6 sm:p-14 lg:p-20 shadow-sm reveal">
+      <div class="max-w-4xl">
+        <p class="font-mono text-xs sm:text-sm font-bold uppercase tracking-widest text-white/80 mb-6">
+          KOCHI · KERALA · INDIA · INTERNATIONAL
+        </p>
+
+        <h2 class="font-display font-extrabold uppercase text-[clamp(1.8rem,8vw,3.75rem)] sm:text-6xl lg:text-[5rem] leading-[0.94] tracking-tightest text-white mb-6">
+          LET'S MAKE THE NEXT MOVE CLEAR.
+        </h2>
+
+        <p class="text-lg sm:text-2xl text-white/90 leading-relaxed max-w-2xl mb-10">
+          Bring us the rough idea, the live problem or the ambition you want to act on.
+        </p>
+
+        <button
+          type="button"
+          data-open-modal="Full Connected System"
+          class="inline-flex items-center justify-center gap-3 bg-lime-dark hover:bg-obsidian text-white font-semibold text-base sm:text-lg px-8 min-h-[48px] py-4 sm:py-5 rounded-full transition-all duration-200 hover:-translate-y-0.5 shadow-md cursor-pointer mb-10"
+        >
+          <span>Talk to MEDIAGOD</span>
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <p class="text-sm sm:text-base font-medium text-white/85">
+          Digital marketing agency in Kochi · branding · websites · production · growth
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom Minimal Editorial Bar -->
+    <div class="max-w-[1440px] mx-auto pt-8 px-1 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-obsidian/65">
+      <div class="flex items-center gap-3">
+        <span class="font-display font-extrabold text-obsidian tracking-tight">MEDIAGOD</span>
+        <span>© <span id="current-year">2026</span> MEDIAGOD. All rights reserved.</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-1">
+        <a href="#point-of-view" class="min-h-[48px] md:min-h-0 inline-flex items-center hover:text-obsidian transition-colors">Point of View</a>
+        <a href="#services" class="min-h-[48px] md:min-h-0 inline-flex items-center hover:text-obsidian transition-colors">Services</a>
+        <a href="#approach" class="min-h-[48px] md:min-h-0 inline-flex items-center hover:text-obsidian transition-colors">Approach</a>
+        <a href="#kochi" class="min-h-[48px] md:min-h-0 inline-flex items-center hover:text-obsidian transition-colors">Kochi</a>
+        <a href="#faq" class="min-h-[48px] md:min-h-0 inline-flex items-center hover:text-obsidian transition-colors">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE PROJECT BRIEF / START A CONVERSATION MODAL                -->
+  <!-- ===================================================================== -->
+  <div
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    class="fixed inset-0 z-50 hidden items-end md:items-center justify-center p-0 md:p-6 bg-obsidian/75 backdrop-blur-sm"
+  >
+    <div
+      id="modal-panel"
+      class="relative w-full h-full md:h-auto md:max-h-[90vh] md:max-w-xl bg-alabaster text-obsidian rounded-none md:rounded-3xl border-0 md:border md:border-hairline shadow-2xl flex flex-col overflow-hidden transform transition-all duration-300 translate-y-4 md:translate-y-0 md:scale-95 opacity-0"
+    >
+      <!-- Top Bar -->
+      <div class="shrink-0 flex items-center justify-between px-5 sm:px-8 py-4 sm:py-5 border-b border-hairline bg-white">
+        <div class="flex items-center gap-2.5">
+          <span class="w-2.5 h-2.5 rounded-full bg-lime border border-obsidian"></span>
+          <span class="font-mono text-xs uppercase tracking-widest text-obsidian/70">START A CONVERSATION</span>
+        </div>
+        <button
+          id="close-modal-btn"
+          type="button"
+          aria-label="Close modal"
+          class="min-w-[48px] min-h-[48px] w-12 h-12 rounded-full border border-hairline flex items-center justify-center hover:bg-obsidian hover:text-white transition-colors cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Scrollable Modal Body -->
+      <div class="flex-1 overflow-y-auto overscroll-contain">
+        <!-- Form View -->
+        <form id="brief-form" class="p-5 sm:p-8 space-y-5">
+          <div>
+            <h3 id="modal-title" class="font-display font-extrabold uppercase text-2xl sm:text-3xl tracking-tight mb-2">
+              LET'S MAKE THE NEXT MOVE CLEAR.
+            </h3>
+            <p class="text-sm text-obsidian/70">
+              Tell us what you are building, launching or trying to improve. We will come back with the right next step.
+            </p>
+          </div>
+
+          <!-- Service Pillar Selector -->
+          <div>
+            <label class="block font-mono text-[11px] uppercase tracking-wider text-obsidian/70 mb-2">
+              FOCUS AREA
+            </label>
+            <div id="pillar-selector" class="flex flex-wrap gap-2">
+              <button type="button" data-pillar="Full Connected System" class="pillar-chip min-h-[48px] inline-flex items-center px-4 py-2 rounded-full text-xs font-semibold border border-obsidian bg-lime text-white cursor-pointer transition-colors">
+                Full Connected System
+              </button>
+              <button type="button" data-pillar="Web & Experience" class="pillar-chip min-h-[48px] inline-flex items-center px-4 py-2 rounded-full text-xs font-semibold border border-hairline bg-white text-obsidian/80 hover:border-obsidian cursor-pointer transition-colors">
+                Web &amp; Experience
+              </button>
+              <button type="button" data-pillar="Brand Building" class="pillar-chip min-h-[48px] inline-flex items-center px-4 py-2 rounded-full text-xs font-semibold border border-hairline bg-white text-obsidian/80 hover:border-obsidian cursor-pointer transition-colors">
+                Brand Building
+              </button>
+              <button type="button" data-pillar="Growth & Media" class="pillar-chip min-h-[48px] inline-flex items-center px-4 py-2 rounded-full text-xs font-semibold border border-hairline bg-white text-obsidian/80 hover:border-obsidian cursor-pointer transition-colors">
+                Growth &amp; Media
+              </button>
+              <button type="button" data-pillar="Content & Production" class="pillar-chip min-h-[48px] inline-flex items-center px-4 py-2 rounded-full text-xs font-semibold border border-hairline bg-white text-obsidian/80 hover:border-obsidian cursor-pointer transition-colors">
+                Content &amp; Production
+              </button>
+            </div>
+            <input type="hidden" id="selected-pillar" name="pillar" value="Full Connected System" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="client-name" class="block font-mono text-[11px] uppercase tracking-wider text-obsidian/70 mb-1.5">
+                YOUR NAME *
+              </label>
+              <input
+                id="client-name"
+                name="name"
+                type="text"
+                required
+                placeholder="Arjun Menon"
+                class="w-full min-h-[48px] rounded-xl bg-white border border-hairline px-4 py-3 text-base sm:text-sm focus:outline-none focus:border-obsidian"
+              />
+            </div>
+            <div>
+              <label for="client-email" class="block font-mono text-[11px] uppercase tracking-wider text-obsidian/70 mb-1.5">
+                EMAIL OR PHONE *
+              </label>
+              <input
+                id="client-email"
+                name="contact"
+                type="text"
+                required
+                placeholder="you@company.com"
+                class="w-full min-h-[48px] rounded-xl bg-white border border-hairline px-4 py-3 text-base sm:text-sm focus:outline-none focus:border-obsidian"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="client-org" class="block font-mono text-[11px] uppercase tracking-wider text-obsidian/70 mb-1.5">
+              BRAND / COMPANY &amp; LOCATION
+            </label>
+            <input
+              id="client-org"
+              name="organization"
+              type="text"
+              placeholder="e.g., Kochi / Bengaluru / Dubai"
+              class="w-full min-h-[48px] rounded-xl bg-white border border-hairline px-4 py-3 text-base sm:text-sm focus:outline-none focus:border-obsidian"
+            />
+          </div>
+
+          <div>
+            <label for="client-brief" class="block font-mono text-[11px] uppercase tracking-wider text-obsidian/70 mb-1.5">
+              THE ROUGH IDEA OR AMBITION *
+            </label>
+            <textarea
+              id="client-brief"
+              name="brief"
+              rows="3"
+              required
+              placeholder="Tell us what you are building, launching or trying to improve..."
+              class="w-full min-h-[112px] rounded-xl bg-white border border-hairline px-4 py-3 text-base sm:text-sm focus:outline-none focus:border-obsidian resize-none"
+            ></textarea>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <span class="font-mono text-[11px] text-obsidian/55">KOCHI · KERALA · INDIA · GLOBAL</span>
+            <button
+              type="submit"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-obsidian hover:bg-lime text-white font-semibold text-sm px-6 min-h-[48px] py-3.5 rounded-full transition-colors cursor-pointer"
+            >
+              <span>Send brief</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Confirmation State (Hidden initially) -->
+        <div id="brief-confirmation" class="hidden p-8 sm:p-10 text-center space-y-5">
+          <div class="w-14 h-14 rounded-full bg-lime border border-obsidian text-white mx-auto flex items-center justify-center font-bold text-xl">
+            ✓
+          </div>
+          <p class="font-mono text-xs uppercase tracking-widest text-obsidian/60">BRIEF RECEIVED</p>
+          <h3 class="font-display font-extrabold uppercase text-2xl sm:text-3xl">
+            WE'VE GOT YOUR NOTE.
+          </h3>
+          <p id="confirmation-summary" class="text-sm sm:text-base text-obsidian/75 max-w-md mx-auto leading-relaxed">
+            Thank you. Our Kochi strategy team will review your brief and come back with the right next step.
+          </p>
+          <div class="pt-4">
+            <button
+              id="reset-modal-btn"
+              type="button"
+              class="inline-flex items-center justify-center gap-2 bg-obsidian text-white font-semibold text-sm px-6 min-h-[48px] py-3 rounded-full hover:bg-lime transition-colors cursor-pointer"
+            >
+              <span>Back to MEDIAGOD</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: INTERACTIONS, ACCORDION, MODAL & SCROLL REVEAL            -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Set current year dynamically
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // 2. Mobile Navigation Drawer
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuCloseBtn = document.getElementById('mobile-menu-close-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+      let isMobileMenuOpen = false;
+
+      function setMobileMenu(open) {
+        if (!mobileMenu || !mobileMenuBtn) return;
+        isMobileMenuOpen = open;
+
+        mobileMenu.classList.toggle('opacity-100', open);
+        mobileMenu.classList.toggle('translate-y-0', open);
+        mobileMenu.classList.toggle('pointer-events-auto', open);
+        mobileMenu.classList.toggle('visible', open);
+
+        mobileMenu.classList.toggle('opacity-0', !open);
+        mobileMenu.classList.toggle('-translate-y-4', !open);
+        mobileMenu.classList.toggle('pointer-events-none', !open);
+        mobileMenu.classList.toggle('invisible', !open);
+
+        if (iconOpen) iconOpen.classList.toggle('hidden', open);
+        if (iconClose) iconClose.classList.toggle('hidden', !open);
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        mobileMenu.setAttribute('aria-hidden', String(!open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => setMobileMenu(!isMobileMenuOpen));
+      }
+
+      if (mobileMenuCloseBtn) {
+        mobileMenuCloseBtn.addEventListener('click', () => setMobileMenu(false));
+      }
+
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const href = link.getAttribute('href');
+          setMobileMenu(false);
+          if (href && href.startsWith('#') && href.length > 1) {
+            const target = document.querySelector(href);
+            if (target) {
+              e.preventDefault();
+              requestAnimationFrame(() => {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              });
+            }
+          }
+        });
+      });
+
+      // 3. FAQ Interactive Accordion
+      const accordionItems = document.querySelectorAll('.accordion-item');
+      accordionItems.forEach((item) => {
+        const trigger = item.querySelector('.accordion-trigger');
+        const icon = item.querySelector('.accordion-icon');
+
+        trigger.addEventListener('click', () => {
+          const isOpen = item.getAttribute('data-open') === 'true';
+
+          // Close all items for clean editorial rhythm
+          accordionItems.forEach((other) => {
+            other.setAttribute('data-open', 'false');
+            const otherBtn = other.querySelector('.accordion-trigger');
+            const otherIcon = other.querySelector('.accordion-icon');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+            if (otherIcon) {
+              otherIcon.textContent = '+';
+              otherIcon.classList.remove('bg-lime', 'text-white');
+              otherIcon.classList.add('bg-alabaster', 'text-obsidian');
+            }
+          });
+
+          // Toggle clicked item
+          if (!isOpen) {
+            item.setAttribute('data-open', 'true');
+            trigger.setAttribute('aria-expanded', 'true');
+            icon.textContent = '−';
+            icon.classList.remove('bg-alabaster', 'text-obsidian');
+            icon.classList.add('bg-lime', 'text-white');
+          }
+        });
+      });
+
+      // 4. Project Brief Modal Logic
+      const modal = document.getElementById('project-modal');
+      const modalPanel = document.getElementById('modal-panel');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+      const resetModalBtn = document.getElementById('reset-modal-btn');
+      const openModalButtons = document.querySelectorAll('[data-open-modal]');
+      const pillarChips = document.querySelectorAll('.pillar-chip');
+      const selectedPillarInput = document.getElementById('selected-pillar');
+      const briefForm = document.getElementById('brief-form');
+      const briefConfirmation = document.getElementById('brief-confirmation');
+      const confirmationSummary = document.getElementById('confirmation-summary');
+
+      function selectPillar(pillarName) {
+        selectedPillarInput.value = pillarName;
+        pillarChips.forEach((chip) => {
+          const matches = chip.getAttribute('data-pillar') === pillarName;
+          chip.classList.toggle('bg-lime', matches);
+          chip.classList.toggle('border-obsidian', matches);
+          chip.classList.toggle('text-white', matches);
+
+          chip.classList.toggle('bg-white', !matches);
+          chip.classList.toggle('border-hairline', !matches);
+          chip.classList.toggle('text-obsidian/80', !matches);
+        });
+      }
+
+      pillarChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          selectPillar(chip.getAttribute('data-pillar'));
+        });
+      });
+
+      function openModal(pillar = 'Full Connected System') {
+        if (isMobileMenuOpen) setMobileMenu(false);
+        selectPillar(pillar);
+        briefForm.classList.remove('hidden');
+        briefConfirmation.classList.add('hidden');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+
+        requestAnimationFrame(() => {
+          modalPanel.classList.remove('translate-y-4', 'md:scale-95', 'opacity-0');
+          modalPanel.classList.add('translate-y-0', 'md:scale-100', 'opacity-100');
+        });
+      }
+
+      function closeModal() {
+        modalPanel.classList.remove('translate-y-0', 'md:scale-100', 'opacity-100');
+        modalPanel.classList.add('translate-y-4', 'md:scale-95', 'opacity-0');
+        setTimeout(() => {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+          document.body.style.overflow = '';
+        }, 220);
+      }
+
+      openModalButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pillar = btn.getAttribute('data-open-modal') || 'Full Connected System';
+          openModal(pillar);
+        });
+      });
+
+      closeModalBtn.addEventListener('click', closeModal);
+      resetModalBtn.addEventListener('click', () => {
+        briefForm.reset();
+        closeModal();
+      });
+
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (!modal.classList.contains('hidden')) {
+            closeModal();
+          } else if (isMobileMenuOpen) {
+            setMobileMenu(false);
+          }
+        }
+      });
+
+      briefForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('client-name').value.trim();
+        const pillar = selectedPillarInput.value;
+
+        confirmationSummary.textContent = `Thank you, ${name}. Our Kochi team has noted your enquiry regarding ${pillar} and will come back with the right next step.`;
+        briefForm.classList.add('hidden');
+        briefConfirmation.classList.remove('hidden');
+      });
+
+      // 5. Scroll Reveal Observer
+      const revealElements = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        );
+        revealElements.forEach((el) => observer.observe(el));
+      } else {
+        revealElements.forEach((el) => el.classList.add('is-visible'));
+      }
+    });
+  </script>
+</body>
+</html>
