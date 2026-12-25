@@ -212,16 +212,179 @@
 </head>
 <body class="bg-alabaster text-obsidian antialiased selection:bg-lime selection:text-white">
 
+  <!-- ===================================================================== -->
+  <!-- MOBILE TOP HEADER BAR (< 768px ONLY; DESKTOP REMAINS FULL-BLEED HERO) -->
+  <!-- ===================================================================== -->
+  <header class="md:hidden sticky top-0 z-40 w-full bg-black/95 backdrop-blur-md text-white border-b border-white/10">
+    <div class="px-3 min-[390px]:px-4 py-3 flex items-center justify-between gap-2">
+      <!-- Left Condensed Wordmark -->
+      <a href="#" class="font-display font-extrabold text-sm min-[390px]:text-base sm:text-lg tracking-tightest uppercase text-white flex items-center gap-1.5 shrink-0">
+        <span class="inline-block w-2 h-2 rounded-full bg-lime"></span>
+        <span>MEDIAGOD</span>
+      </a>
+
+      <!-- Right CTA Pill & Hamburger Button -->
+      <div class="flex items-center gap-1.5 min-[390px]:gap-2 shrink-0">
+        <button
+          type="button"
+          data-open-modal="Full Connected System"
+          class="inline-flex items-center justify-center gap-1 rounded-full border border-white/60 px-2.5 min-[390px]:px-3.5 py-1.5 min-h-[40px] text-[10px] min-[390px]:text-[11px] font-semibold uppercase tracking-normal min-[390px]:tracking-wider text-white hover:bg-white hover:text-black transition-colors whitespace-nowrap cursor-pointer"
+        >
+          <span>START A PROJECT</span>
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="md:hidden inline-flex items-center justify-center min-w-[40px] min-h-[40px] w-10 h-10 rounded-full border border-white/25 bg-white/5 text-white hover:bg-white hover:text-black transition-colors cursor-pointer shrink-0"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 17h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Editorial Mobile Navigation Drawer -->
+  <div
+    id="mobile-menu"
+    aria-hidden="true"
+    class="fixed inset-0 z-50 md:hidden bg-obsidian text-white flex flex-col justify-between px-5 pt-3 pb-8 overflow-y-auto overscroll-contain transition-all duration-300 ease-out opacity-0 -translate-y-4 pointer-events-none invisible"
+  >
+    <div>
+      <div class="h-14 flex items-center justify-between border-b border-hairlineLight pb-3">
+        <a href="#" class="mobile-nav-link font-display font-extrabold text-lg tracking-tightest uppercase text-[#5183A7] flex items-center gap-2">
+          <span class="inline-block w-2 h-2 rounded-full bg-lime"></span>
+          <span>MEDIAGOD</span>
+        </a>
+        <button
+          id="mobile-menu-close-btn"
+          type="button"
+          aria-label="Close menu"
+          class="inline-flex items-center justify-center min-w-[48px] min-h-[48px] w-12 h-12 rounded-full border border-hairlineLight bg-charcoal text-white hover:bg-lime hover:text-white transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="font-mono text-[11px] uppercase tracking-widest text-lime mt-6 mb-4">
+        (NAVIGATION)
+      </p>
+
+      <nav aria-label="Mobile Navigation" class="flex flex-col divide-y divide-hairlineLight border-t border-b border-hairlineLight">
+        <a href="#point-of-view" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>Point of View</span>
+          <span class="font-mono text-xs text-white/45">01</span>
+        </a>
+        <a href="#services" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>Services</span>
+          <span class="font-mono text-xs text-white/45">02</span>
+        </a>
+        <a href="#approach" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>Approach</span>
+          <span class="font-mono text-xs text-white/45">03</span>
+        </a>
+        <a href="#kochi" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>Kochi</span>
+          <span class="font-mono text-xs text-white/45">04</span>
+        </a>
+        <a href="#faq" class="mobile-nav-link min-h-[56px] py-3.5 flex items-center justify-between gap-4 font-display font-bold text-2xl uppercase tracking-tight text-white hover:text-lime transition-colors">
+          <span>FAQ</span>
+          <span class="font-mono text-xs text-white/45">05</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-8 space-y-5">
+      <button
+        type="button"
+        data-open-modal="Full Connected System"
+        class="mobile-drawer-cta w-full min-h-[52px] inline-flex items-center justify-center gap-3 bg-lime hover:bg-lime-hover text-white font-semibold text-base px-6 py-3.5 rounded-full transition-colors cursor-pointer"
+      >
+        <span>Start a project</span>
+        <span aria-hidden="true">→</span>
+      </button>
+      <p class="font-mono text-[11px] uppercase tracking-widest text-white/55 text-center">
+        KOCHI · KERALA · INDIA · GLOBAL
+      </p>
+    </div>
+  </div>
+
   <main>
     <!-- ===================================================================== -->
     <!-- SECTION 1 — HERO (FULL-BLEED BILLBOARD SHOWCASE)                      -->
     <!-- ===================================================================== -->
     <section
       data-placeholder-label="HERO BILLBOARD · ./assets/hero-billboard.jpg"
-      class="relative w-full min-h-[78vh] md:min-h-screen bg-black flex flex-col justify-between overflow-hidden border-b border-hairline"
+      class="relative w-full min-h-[88svh] md:min-h-screen bg-black flex flex-col justify-between overflow-hidden border-b border-hairline"
     >
-      <!-- 16:9 Stage (locked to exact image coordinates on md+ so links never overlap MEDIA GOD letters) -->
-      <div class="hero-billboard-stage pointer-events-none">
+      <!-- MOBILE (< 768px): Dedicated Portrait Billboard Frame with Upward Ceiling Reflection & Screen Links -->
+      <div class="md:hidden relative w-full aspect-[1080/1824] my-auto bg-black">
+        <!-- IMAGE PLACEHOLDER 01M: Mobile Hero Visual — Portrait MEDIAGOD billboard with reflection & extended lower screen (Recommended: 1080x1824 -> ./assets/hero-mobile.jpg) -->
+        <img
+          src="./assets/hero-mobile.jpg"
+          onerror="this.onerror=null;this.src='./assets/hero-billboard.jpg';"
+          alt="MEDIAGOD architectural billboard with ceiling reflection and traveler silhouette"
+          class="w-full h-full object-cover object-center pointer-events-none"
+        />
+
+        <!-- Interactive Links & Action Pills Inside Lower #5183A7 Screen Band (Below MEDIA GOD) -->
+        <div class="absolute left-[9.2%] right-[8.8%] top-[37.5%] bottom-[39%] flex flex-col items-center justify-center text-center px-1 z-10">
+          <!-- 2 Balanced Rows of Service Links -->
+          <nav
+            aria-label="Mobile Hero Service Quick Links"
+            class="w-full flex flex-col items-center justify-center gap-y-1 text-[#000000] font-sans font-bold uppercase text-[8px] min-[390px]:text-[9px] min-[414px]:text-[9.5px] tracking-[0.04em] min-[414px]:tracking-[0.08em] leading-tight"
+          >
+            <div class="flex flex-nowrap items-center justify-center gap-x-1.5 min-[390px]:gap-x-2.5">
+              <a href="#brand-building" class="py-1 hover:underline hover:opacity-75 transition-opacity whitespace-nowrap">BRANDING</a>
+              <span aria-hidden="true" class="text-black/45 select-none">|</span>
+              <a href="#web-experience" class="py-1 hover:underline hover:opacity-75 transition-opacity whitespace-nowrap">DIGITAL SOLUTIONS</a>
+            </div>
+            <div class="flex flex-nowrap items-center justify-center gap-x-1.5 min-[390px]:gap-x-2.5">
+              <a href="#content-production" class="py-1 hover:underline hover:opacity-75 transition-opacity whitespace-nowrap">CREATIVE PRODUCTION</a>
+              <span aria-hidden="true" class="text-black/45 select-none">|</span>
+              <a href="#growth-media" class="py-1 hover:underline hover:opacity-75 transition-opacity whitespace-nowrap">PERFORMANCE MARKETING</a>
+            </div>
+          </nav>
+
+          <!-- 3 Action Pills in One Row -->
+          <div class="flex items-center justify-center gap-2 min-[390px]:gap-2.5 mt-3.5">
+            <a
+              href="#point-of-view"
+              class="bg-black hover:bg-neutral-900 text-white rounded-full px-3.5 min-[390px]:px-4 py-2 text-[10px] min-[390px]:text-[11px] font-semibold uppercase tracking-wider min-h-[40px] inline-flex items-center justify-center transition-colors whitespace-nowrap"
+            >
+              ABOUT US
+            </a>
+            <a
+              href="#approach"
+              class="bg-black hover:bg-neutral-900 text-white rounded-full px-3.5 min-[390px]:px-4 py-2 text-[10px] min-[390px]:text-[11px] font-semibold uppercase tracking-wider min-h-[40px] inline-flex items-center justify-center transition-colors whitespace-nowrap"
+            >
+              WORK
+            </a>
+            <button
+              type="button"
+              data-open-modal="Full Connected System"
+              class="bg-black hover:bg-neutral-900 text-white rounded-full px-3.5 min-[390px]:px-4 py-2 text-[10px] min-[390px]:text-[11px] font-semibold uppercase tracking-wider min-h-[40px] inline-flex items-center justify-center gap-1 transition-colors cursor-pointer whitespace-nowrap"
+            >
+              <span>CONTACT</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESKTOP (md+): Locked 16:9 Stage (Intact) -->
+      <div class="hidden md:block hero-billboard-stage pointer-events-none">
         <!-- IMAGE PLACEHOLDER 01: Hero Visual — MEDIAGOD architectural billboard with traveler silhouette & ceiling reflection (Recommended: 16:9 widescreen ~2400x1350px -> ./assets/hero-billboard.jpg) -->
         <img
           src="./assets/hero-billboard.jpg"
@@ -270,47 +433,11 @@
         </div>
       </div>
 
-      <!-- Mobile Overlay (< 768px): 2-row service links + centered action buttons strictly below DIA GO -->
-      <div class="md:hidden relative z-10 mt-auto mb-2.5 px-3 flex flex-col items-center text-center">
-        <nav
-          aria-label="Mobile Hero Service Quick Links"
-          class="w-full max-w-[344px] sm:max-w-[400px] grid grid-cols-2 items-center justify-center gap-x-2 gap-y-1 text-[#000000] font-sans font-bold uppercase text-[10px] sm:text-xs tracking-wider leading-tight bg-[#5183A7]/95 rounded-2xl px-3 py-2 shadow-lg"
-        >
-          <a href="#brand-building" class="min-h-[32px] inline-flex items-center justify-center hover:underline hover:opacity-75 transition-opacity whitespace-nowrap">BRANDING</a>
-          <a href="#web-experience" class="min-h-[32px] inline-flex items-center justify-center hover:underline hover:opacity-75 transition-opacity whitespace-nowrap">DIGITAL SOLUTIONS</a>
-          <a href="#content-production" class="min-h-[32px] inline-flex items-center justify-center hover:underline hover:opacity-75 transition-opacity whitespace-nowrap">CREATIVE PRODUCTION</a>
-          <a href="#growth-media" class="min-h-[32px] inline-flex items-center justify-center hover:underline hover:opacity-75 transition-opacity whitespace-nowrap">PERFORMANCE MARKETING</a>
-        </nav>
-
-        <div class="mt-2 flex flex-wrap items-center justify-center gap-2 sm:gap-2.5">
-          <a
-            href="#point-of-view"
-            class="min-h-[44px] inline-flex items-center justify-center bg-black hover:bg-neutral-900 text-white px-4 sm:px-5 py-2 text-xs font-medium uppercase tracking-wider rounded-full transition-colors whitespace-nowrap"
-          >
-            ABOUT US
-          </a>
-          <a
-            href="#approach"
-            class="min-h-[44px] inline-flex items-center justify-center bg-black hover:bg-neutral-900 text-white px-4 sm:px-5 py-2 text-xs font-medium uppercase tracking-wider rounded-full transition-colors whitespace-nowrap"
-          >
-            WORK
-          </a>
-          <button
-            type="button"
-            data-open-modal="Full Connected System"
-            class="min-h-[44px] inline-flex items-center justify-center gap-1.5 bg-black hover:bg-neutral-900 text-white px-4 sm:px-5 py-2 text-xs font-medium uppercase tracking-wider rounded-full transition-colors cursor-pointer whitespace-nowrap"
-          >
-            <span>CONTACT</span>
-            <span aria-hidden="true">→</span>
-          </button>
-        </div>
-      </div>
-
       <!-- Subtle Bottom Center Scroll Cue -->
-      <div class="relative z-10 pb-2.5 md:pb-5 pt-1 flex justify-center md:mt-auto pointer-events-none">
+      <div class="relative md:mt-auto z-20 flex justify-center pointer-events-none">
         <a
           href="#point-of-view"
-          class="pointer-events-auto inline-flex items-center gap-1.5 font-mono text-[10px] sm:text-xs uppercase tracking-widest text-white/90 hover:text-white transition-colors whitespace-nowrap py-1 px-3 drop-shadow-[0_1px_4px_rgba(0,0,0,0.85)]"
+          class="pointer-events-auto inline-flex items-center gap-1.5 font-mono text-[11px] tracking-[0.2em] uppercase text-white/85 hover:text-white transition-colors whitespace-nowrap pb-5 pt-2 px-3 drop-shadow-[0_1px_4px_rgba(0,0,0,0.85)]"
         >
           <span>SCROLL TO EXPLORE</span>
           <span aria-hidden="true">↓</span>
@@ -1402,7 +1529,61 @@
       const yearEl = document.getElementById('current-year');
       if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-      // 2. FAQ Interactive Accordion
+      // 2. Mobile Navigation Drawer
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuCloseBtn = document.getElementById('mobile-menu-close-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+      let isMobileMenuOpen = false;
+
+      function setMobileMenu(open) {
+        if (!mobileMenu || !mobileMenuBtn) return;
+        isMobileMenuOpen = open;
+
+        mobileMenu.classList.toggle('opacity-100', open);
+        mobileMenu.classList.toggle('translate-y-0', open);
+        mobileMenu.classList.toggle('pointer-events-auto', open);
+        mobileMenu.classList.toggle('visible', open);
+
+        mobileMenu.classList.toggle('opacity-0', !open);
+        mobileMenu.classList.toggle('-translate-y-4', !open);
+        mobileMenu.classList.toggle('pointer-events-none', !open);
+        mobileMenu.classList.toggle('invisible', !open);
+
+        if (iconOpen) iconOpen.classList.toggle('hidden', open);
+        if (iconClose) iconClose.classList.toggle('hidden', !open);
+        mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        mobileMenu.setAttribute('aria-hidden', String(!open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => setMobileMenu(!isMobileMenuOpen));
+      }
+
+      if (mobileMenuCloseBtn) {
+        mobileMenuCloseBtn.addEventListener('click', () => setMobileMenu(false));
+      }
+
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const href = link.getAttribute('href');
+          setMobileMenu(false);
+          if (href && href.startsWith('#') && href.length > 1) {
+            const target = document.querySelector(href);
+            if (target) {
+              e.preventDefault();
+              requestAnimationFrame(() => {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              });
+            }
+          }
+        });
+      });
+
+      // 3. FAQ Interactive Accordion
       const accordionItems = document.querySelectorAll('.accordion-item');
       accordionItems.forEach((item) => {
         const trigger = item.querySelector('.accordion-trigger');
@@ -1468,6 +1649,7 @@
       });
 
       function openModal(pillar = 'Full Connected System') {
+        if (isMobileMenuOpen) setMobileMenu(false);
         selectPillar(pillar);
         briefForm.classList.remove('hidden');
         briefConfirmation.classList.add('hidden');
@@ -1509,8 +1691,12 @@
       });
 
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
-          closeModal();
+        if (e.key === 'Escape') {
+          if (!modal.classList.contains('hidden')) {
+            closeModal();
+          } else if (isMobileMenuOpen) {
+            setMobileMenu(false);
+          }
         }
       });
 
